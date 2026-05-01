@@ -1,0 +1,35 @@
+{
+  "name": "repo-guardian",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A production-quality GitHub automation bot built with Probot.",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "dev": "node ./lib/server.js",
+    "dev:probot": "probot run ./lib/index.js",
+    "dev:ts": "tsx watch src/server.ts",
+    "lint:types": "tsc -p tsconfig.test.json --noEmit",
+    "test": "jest --runInBand",
+    "test:watch": "jest --watch"
+  },
+  "keywords": [
+    "probot",
+    "github-app",
+    "automation",
+    "octokit"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.6.1",
+    "probot": "^14.3.2"
+  },
+  "devDependencies": {
+    "@types/jest": "^29.5.14",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.2.5",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
