@@ -12,7 +12,7 @@ Production-quality GitHub automation bot built with [Probot](https://probot.gith
 - **PR quality check**: on PR open/edit, if the PR body is empty, comments asking for a description
 
 ## Architecture
-[Architecture](assets/diagram.png)
+![Architecture](assets/diagram.png)
 
 ## Prerequisites
 
